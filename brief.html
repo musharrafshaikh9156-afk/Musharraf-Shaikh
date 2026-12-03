@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Share your project points and mail brief with Musharraf Shaikh.">
+  <title>Project Mail Brief — Musharraf Shaikh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="brief.css">
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Brief navigation">
+      <a class="brand" href="index.html">mushu<span>.</span></a>
+      <div class="nav-links">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="index.html">Back to portfolio <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main class="brief-page">
+    <section class="wrap brief-header">
+      <p class="eyebrow"><span class="status-dot"></span> CLIENT MAIL BRIEF</p>
+      <h1>Share your <span class="accent">project points.</span></h1>
+      <p class="hero-description">Write out your key goals, deliverables, or paste notes from an email thread. You can send them straight to mail or copy a formatted summary.</p>
+    </section>
+
+    <section class="wrap brief-layout" id="mail-brief">
+     <form class="mail-panel" id="clientBriefForm">
+        <input type="hidden" name="access_key" value="2bb426bf-1df6-4833-abd7-8a7134588a21">
+        <input type="hidden" name="subject" value="New Client Project Brief — Portfolio">
+        <input type="hidden" name="from_name" value="Musharraf Portfolio">
+        <input type="checkbox" name="botcheck" style="display: none;">
+
+        <div class="mail-panel-top">
+          <div>
+            <p class="eyebrow">NEW MAIL BRIEF</p>
+            <h2>Client points &amp; scope</h2>
+          </div>
+          <span class="mail-badge">Direct to Gmail</span>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="clientName">Your Name</label>
+            <input type="text" id="clientName" name="name" placeholder="e.g. Rohan Joshi" required>
+          </div>
+          <div class="field-group">
+            <label for="clientEmail">Your Email</label>
+            <input type="email" id="clientEmail" name="email" placeholder="you@company.com" required>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="projectType">What are we building?</label>
+            <select id="projectType" name="project_type">
+              <option value="UI/UX Design & Prototyping">UI/UX Design &amp; Prototyping</option>
+              <option value="Mobile App Design">Mobile App Design</option>
+              <option value="Website / Landing Page UI">Website / Landing Page UI</option>
+              <option value="Design Audit / Redesign">Design Audit / Redesign</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="timeline">Target Timeline</label>
+            <input type="text" id="timeline" name="timeline" placeholder="e.g. 2–3 weeks or flexible">
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="clientPoints">Key Points / Mail Notes</label>
+          <textarea id="clientPoints" name="message" rows="7" placeholder="- Main goal of the product or screen&#10;- Key features or flows you want covered&#10;- Reference links, deadlines, or feedback points" required></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="button button-light" id="submitBriefBtn">Send mail directly <span>↗</span></button>
+          <button type="button" class="secondary-btn" id="copyBriefBtn">Copy formatted mail</button>
+          <span class="form-status" id="briefStatus" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+
+      <aside class="brief-guide">
+        <div class="guide-card">
+          <p class="eyebrow">HOW IT WORKS</p>
+          <h3>Clean points beat long specs</h3>
+          <p>Share what problem you're solving and what success looks like. Even rough bullet points from an existing email are enough to get started.</p>
+          <ul class="guide-list">
+            <li><span>01</span> Add your name, email, and project focus.</li>
+            <li><span>02</span> List your key requirements or paste mail points.</li>
+            <li><span>03</span> Launch your mail app pre-filled or copy the text.</li>
+          </ul>
+        </div>
+
+        <div class="guide-card guide-accent">
+          <p class="eyebrow">DIRECT CONTACT</p>
+          <h3>Prefer standard email?</h3>
+          <p>Reach out directly at <strong id="recipientDisplay">yourmail@gmail.com</strong> with attachments or links.</p>
+          <a class="text-link" href="mailto:yourmail@gmail.com">Send direct email <span>↗</span></a>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <script src="brief.js"></script>
+</body>
+</html>
